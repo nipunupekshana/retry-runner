@@ -29,7 +29,7 @@ jobs:
     timeout-minutes: 25   # a successful launch waits up to 15 min for RUNNING
     env:
       # The one-off network join key expires 7 days after it was made; stop before that. Update when the key changes.
-      TS_KEY_STOP_AFTER: "2026-11-22T18:00:00Z"
+      TS_KEY_STOP_AFTER: "2027-01-07T18:00:00Z"
       WORKFLOW_FILE: run.yml
     steps:
       # Pinned to an exact commit (v6) so a changed tag can't run new code next to our secrets.
